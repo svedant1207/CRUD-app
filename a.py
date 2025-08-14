@@ -1,7 +1,7 @@
 import json
 from urllib.request import urlopen
 
-api_key = "314e6af8626c0ccdfbbfa47bb20b633e"
+api_key = ""
 
 # geolocation
 city_name = input("Enter city name: ")
